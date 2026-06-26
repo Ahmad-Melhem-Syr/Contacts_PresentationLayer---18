@@ -52,7 +52,6 @@
             this.DGVContacts.RowTemplate.Height = 26;
             this.DGVContacts.Size = new System.Drawing.Size(1302, 446);
             this.DGVContacts.TabIndex = 0;
-            this.DGVContacts.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
             // label1
             // 
@@ -99,6 +98,7 @@
             this.btnEdit.TabIndex = 4;
             this.btnEdit.Text = "Edit";
             this.btnEdit.UseVisualStyleBackColor = false;
+            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click_1);
             // 
             // btnDelete
             // 

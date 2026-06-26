@@ -89,7 +89,7 @@
             this.label3.Size = new System.Drawing.Size(87, 16);
             this.label3.TabIndex = 2;
             this.label3.Text = "Last Name : ";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
+          
             // 
             // label4
             // 
@@ -314,7 +314,7 @@
             this.cbCode.Name = "cbCode";
             this.cbCode.Size = new System.Drawing.Size(280, 24);
             this.cbCode.TabIndex = 26;
-            this.cbCode.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
+        
             // 
             // cbPhoneCode
             // 

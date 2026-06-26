@@ -408,7 +408,7 @@ namespace Contacts_PresentationLayer
                 MessageBox.Show("The contact could not be deleted. Please try again.", "Delete Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-        private void Form_Two_Add_Update()
+        private void Form_Two_Add()
         {
             clsContact Add_Contact = new clsContact();
 
@@ -426,18 +426,33 @@ namespace Contacts_PresentationLayer
         }
         private void button1_Click(object sender, EventArgs e)
         {
-            Form_Two_Add_Update();
+            Form_Two_Add();
         }
-        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        { 
-            
-        }
-        private void btnSearch_Click_1(object sender, EventArgs e)
-            
+        private void Form_Two_Edit_Update()
         {
+            if (DGVContacts.CurrentRow == null)
+            {
+                MessageBox.Show("Please Select a Contact First.", "No Selection", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
 
+            int ContactID = Convert.ToInt32(DGVContacts.CurrentRow.Cells["ContactID"].Value);
+
+            clsContact Contact = clsContact.FindContacts(ContactID);
+
+            if (Contact == null)
+            {
+                MessageBox.Show("Contact not found.", "Error",MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            Form_Add_Update Frm = new Form_Add_Update(Contact);
+
+            if (Frm.ShowDialog() == DialogResult.OK) { DGV_Data_Source(); }
         }
-
-       
+        private void btnEdit_Click_1(object sender, EventArgs e)
+        {
+            Form_Two_Edit_Update();
+        }
     }
 }
