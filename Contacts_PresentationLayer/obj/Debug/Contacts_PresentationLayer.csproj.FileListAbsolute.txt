@@ -13,5 +13,5 @@ D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj
 D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj\Debug\Contacts_PresentationLayer.exe
 D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj\Debug\Contacts_PresentationLayer.pdb
 D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj\Debug\Contacts_PresentationLayer.exe.config
-D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj\Debug\Contacts_PresentationLayer.Form1.resources
 D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj\Debug\Contacts_PresentationLayer.Form_Add_Update.resources
+D:\Projectes - Vs 2022\Contacts_PresentationLayer\Contacts_PresentationLayer\obj\Debug\Contacts_PresentationLayer.Frm_Contact_Maneger.resources

@@ -14,11 +14,11 @@ using static System.Windows.Forms.LinkLabel;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.TrayNotify;
 namespace Contacts_PresentationLayer
 {
-    public partial class Form1 : Form
+    public partial class Frm_Contact_Maneger : Form
     {
-        Panel TopPanel;
+        Panel     TopPanel;
         DataTable AllContacts;
-        public Form1()
+        public Frm_Contact_Maneger()
         {
             InitializeComponent();
         }
@@ -91,7 +91,8 @@ namespace Contacts_PresentationLayer
             // ScrollBars Settings
             //==============================================================
 
-            DGVContacts.ScrollBars = ScrollBars.None;
+             DGVContacts.ScrollBars = ScrollBars.None;
+           // DGVContacts.ScrollBars = ScrollBars.Vertical;
         }
         void Borders_Grid_Lines_Settings()
         {
@@ -312,7 +313,7 @@ namespace Contacts_PresentationLayer
             {
                 int rowsHeight     = DGVContacts.Rows.Count * DGVContacts.RowTemplate.Height;
 
-                DGVContacts.Height = DGVContacts.ColumnHeadersHeight + rowsHeight + 2;
+               // DGVContacts.Height = DGVContacts.ColumnHeadersHeight + rowsHeight + 2;
 
                 DGVContacts.ScrollBars = ScrollBars.None;
             };

@@ -1,6 +1,6 @@
 ﻿namespace Contacts_PresentationLayer
 {
-    partial class Form1
+    partial class Frm_Contact_Maneger
     {
         /// <summary>
         /// Required designer variable.
@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Frm_Contact_Maneger));
             this.DGVContacts = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
             this.txtSearch = new System.Windows.Forms.TextBox();
@@ -50,6 +51,7 @@
             this.DGVContacts.ReadOnly = true;
             this.DGVContacts.RowHeadersWidth = 51;
             this.DGVContacts.RowTemplate.Height = 26;
+            this.DGVContacts.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.DGVContacts.Size = new System.Drawing.Size(1302, 446);
             this.DGVContacts.TabIndex = 0;
             // 
@@ -128,7 +130,7 @@
             this.btnSearch.UseVisualStyleBackColor = false;
             this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click_2);
             // 
-            // Form1
+            // Frm_Contact_Maneger
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -140,8 +142,9 @@
             this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.DGVContacts);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Name = "Frm_Contact_Maneger";
+            this.Text = "Contact Maneger";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.DGVContacts)).EndInit();
             this.ResumeLayout(false);

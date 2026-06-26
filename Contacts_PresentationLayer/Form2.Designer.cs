@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_Add_Update));
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -89,7 +90,6 @@
             this.label3.Size = new System.Drawing.Size(87, 16);
             this.label3.TabIndex = 2;
             this.label3.Text = "Last Name : ";
-          
             // 
             // label4
             // 
@@ -298,7 +298,6 @@
             // 
             // pbImagePath
             // 
-          
             this.pbImagePath.Location = new System.Drawing.Point(546, 170);
             this.pbImagePath.Name = "pbImagePath";
             this.pbImagePath.Size = new System.Drawing.Size(209, 228);
@@ -314,7 +313,6 @@
             this.cbCode.Name = "cbCode";
             this.cbCode.Size = new System.Drawing.Size(280, 24);
             this.cbCode.TabIndex = 26;
-        
             // 
             // cbPhoneCode
             // 
@@ -357,8 +355,9 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.ForeColor = System.Drawing.Color.White;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Form_Add_Update";
-            this.Text = "Form2";
+            this.Text = "Add & Update Contact";
             ((System.ComponentModel.ISupportInitialize)(this.pbImagePath)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
